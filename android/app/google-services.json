@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "720898703960",
+    "project_id": "fir-pushnotification-bce39",
+    "storage_bucket": "fir-pushnotification-bce39.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720898703960:android:7057d9e4cc44ba59a4c02d",
+        "android_client_info": {
+          "package_name": "com.noti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFnoxv5nHslgMHod9U5fWDpQwAwiyDMu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
